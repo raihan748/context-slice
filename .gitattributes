@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.rs text eol=lf
+*.go text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.ts text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.md text eol=lf
